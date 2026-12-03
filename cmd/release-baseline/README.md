@@ -11,6 +11,9 @@ python3 cmd/release-baseline/release_baseline.py lookup  --release 3.6 --repo op
 # From GitHub (set GITHUB_TOKEN or GH_TOKEN, or log in with `gh`)
 python3 cmd/release-baseline/release_baseline.py resolve --release 3.6 --repo opendatahub-io/odh-dashboard
 
+# From the downstream early-access branch rhoai-3.7-ea.1
+python3 cmd/release-baseline/release_baseline.py resolve --release 3.7-ea.1 --repo opendatahub-io/eval-hub --format sha
+
 # Only the SHA, for scripts
 python3 cmd/release-baseline/release_baseline.py lookup  --release 3.6 --repo opendatahub-io/odh-dashboard --format sha
 ```
@@ -113,6 +116,10 @@ the release branch:
 python3 cmd/release-baseline/release_baseline.py generate --release 3.7 \
   --repos-file data/release-baselines/repos.txt --output data/release-baselines/3.7.json
 ```
+
+For an early-access release, pass the full release identifier to `generate` and
+`lookup`. For example, use `--release 3.7-ea.1` with the snapshot
+`data/release-baselines/3.7-ea.1.json`.
 
 ## Development
 

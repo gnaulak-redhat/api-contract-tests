@@ -141,8 +141,8 @@ def test_missing_merge_base_is_an_error():
         resolve(world(compare={"status": "diverged", "ahead_by": 1, "behind_by": 1, "merge_base_commit": {}}))
 
 
-@pytest.mark.parametrize("release", ["3", "3.6.1", "v3.6", "latest", ""])
-def test_release_must_look_like_major_dot_minor(release):
+@pytest.mark.parametrize("release", ["3", "3.6.1", "v3.6", "latest", "", "3.7-ea", "3.7-ea.x", "rhoai-3.7-ea.1"])
+def test_release_rejects_invalid_identifiers(release):
     with pytest.raises(rb.ResolveError, match="release must look like"):
         rb.resolve(rb.GitHub(FakeGitHub(world())), "opendatahub-io/kserve", release)
 
@@ -378,10 +378,14 @@ def test_resolve_text_names_the_release_and_the_baseline():
     assert "downstream-only" in out
 
 
-def test_resolve_json_is_machine_readable():
-    code, out, _ = cli(["resolve", "--release", "3.6", "--repo", "opendatahub-io/kserve", "--format", "json"])
+@pytest.mark.parametrize("release", ["3.6", "3.7-ea.1"])
+def test_resolve_json_is_machine_readable(release):
+    release_ref = f"rhoai-{release}"
+    code, out, _ = cli(["resolve", "--release", release, "--repo", "opendatahub-io/kserve", "--format", "json"],
+                       repos=world(branches={release_ref: RELEASE_SHA}))
+    assert code == 0
     data = json.loads(out)
-    assert code == 0 and data["baseline_sha"] == SHARED and data["release_ref"] == "rhoai-3.6"
+    assert data["baseline_sha"] == SHARED and data["release_ref"] == release_ref
 
 
 def test_unresolved_exits_2_with_the_reason_on_stderr():
@@ -405,13 +409,15 @@ def test_resolve_with_an_image_uses_its_label(tmp_path):
     assert (code, out.getvalue().strip()) == (0, sha("9"))
 
 
-def test_generate_then_lookup_round_trip(tmp_path):
+@pytest.mark.parametrize("release", ["3.6", "3.7-ea.1"])
+def test_generate_then_lookup_round_trip(tmp_path, release):
     repos_file = tmp_path / "repos.txt"
     repos_file.write_text("opendatahub-io/kserve\n")
-    output = tmp_path / "data" / "3.6.json"
-    code, out, _ = cli(["generate", "--release", "3.6", "--repos-file", str(repos_file), "--output", str(output)])
+    output = tmp_path / "data" / f"{release}.json"
+    code, out, _ = cli(["generate", "--release", release, "--repos-file", str(repos_file), "--output", str(output)],
+                       repos=world(branches={f"rhoai-{release}": RELEASE_SHA}))
     assert code == 0 and "1 resolved, 0 unresolved" in out
-    code, out, _ = cli(["lookup", "--release", "3.6", "--repo", "opendatahub-io/kserve", "--data", str(output), "--format", "sha"])
+    code, out, _ = cli(["lookup", "--release", release, "--repo", "opendatahub-io/kserve", "--data", str(output), "--format", "sha"])
     assert (code, out.strip()) == (0, SHARED)
 
 

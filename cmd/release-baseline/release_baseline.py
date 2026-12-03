@@ -52,7 +52,8 @@ API = "https://api.github.com"
 DOWNSTREAM_ORG = "red-hat-data-services"
 RELEASE_BRANCH = "rhoai-{release}"
 FULL_SHA = re.compile(r"[0-9a-f]{40}")
-RELEASE = re.compile(r"[0-9]+\.[0-9]+")
+RELEASE = re.compile(r"[0-9]+\.[0-9]+(?:-ea\.[0-9]+)?")
+RELEASE_HELP = "release identifier, for example 3.6 or 3.7-ea.1"
 # Downstream names of upstream repositories that were renamed downstream.
 DOWNSTREAM_NAMES = {
     "opendatahub-operator": "rhods-operator",
@@ -263,7 +264,7 @@ def downstream_repo_for(repo: str) -> str:
 def resolve(gh: GitHub, repo: str, release: str, downstream: str | None = None,
             image: str | None = None, image_labels: Mapping[str, str] | None = None) -> Resolution:
     if not RELEASE.fullmatch(release):
-        raise ResolveError(f"release must look like 3.6, got {release!r}")
+        raise ResolveError(f"release must look like 3.6 or 3.7-ea.1, got {release!r}")
     if "/" not in repo:
         raise ResolveError(f"repository must be ORG/NAME, got {repo!r}")
     downstream = downstream or downstream_repo_for(repo)
@@ -365,7 +366,7 @@ def build_parser() -> argparse.ArgumentParser:
     sub = parser.add_subparsers(dest="command", required=True)
     for name in ("resolve", "lookup"):
         p = sub.add_parser(name)
-        p.add_argument("--release", required=True, help="release, for example 3.6")
+        p.add_argument("--release", required=True, help=RELEASE_HELP)
         p.add_argument("--repo", required=True, help="repository the baseline is for, ORG/NAME")
         p.add_argument("--format", choices=("text", "sha", "json"), default="text")
         if name == "resolve":
@@ -374,7 +375,7 @@ def build_parser() -> argparse.ArgumentParser:
         else:
             p.add_argument("--data", type=Path, help="data file (default data/release-baselines/<release>.json)")
     p = sub.add_parser("generate")
-    p.add_argument("--release", required=True)
+    p.add_argument("--release", required=True, help=RELEASE_HELP)
     p.add_argument("--repos-file", type=Path, required=True, help="lines of: UPSTREAM [DOWNSTREAM]")
     p.add_argument("--output", type=Path, required=True)
     return parser

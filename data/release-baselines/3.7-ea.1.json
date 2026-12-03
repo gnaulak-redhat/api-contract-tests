@@ -1,0 +1,682 @@
+{
+  "generated": "2026-12-03T06:36:49Z",
+  "method": "baseline = merge base of the downstream release branch and the upstream default branch",
+  "release": "3.7-ea.1",
+  "repos": {
+    "opendatahub-io/MLServer": {
+      "baseline_sha": "5c2fb795663bea30cd6b2890d6c621dbac28b2dd",
+      "default_branch": "master",
+      "downstream_repo": "red-hat-data-services/MLServer",
+      "relation": "diverged",
+      "release_only_commits": 340,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "f74e16b39a3dab605315d84868ae26412849cd8e",
+      "repo_only_commits": 68
+    },
+    "opendatahub-io/NeMo-Guardrails": {
+      "baseline_sha": "5dadfe885adc9e698e9731c2919c947b05baac5f",
+      "default_branch": "develop",
+      "downstream_repo": "red-hat-data-services/NeMo-Guardrails",
+      "relation": "diverged",
+      "release_only_commits": 223,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "c344296e41900d4c9ae055d5d3a2bc3dca74cde3",
+      "repo_only_commits": 51
+    },
+    "opendatahub-io/ai-gateway-controller": {
+      "baseline_sha": "0f2426f2677a11be01e0ea373daebec9353fe4b4",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/ai-gateway-controller",
+      "relation": "diverged",
+      "release_only_commits": 162,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "cc1c7a64b850986626072a5d801c6c486c1f3da0",
+      "repo_only_commits": 9
+    },
+    "opendatahub-io/ai-gateway-operator": {
+      "baseline_sha": "7d7885598a95f5972e4dd5b87cbe0938475f99c0",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/ai-gateway-operator",
+      "relation": "diverged",
+      "release_only_commits": 218,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "53c5a9d528a50fcd299473d9ebdc71031317cc11",
+      "repo_only_commits": 11
+    },
+    "opendatahub-io/ai-gateway-payload-processing": {
+      "baseline_sha": "1935a67f6d07b10df9cfdfccfa31e18e58602c03",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/ai-gateway-payload-processing",
+      "relation": "diverged",
+      "release_only_commits": 270,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "1df8b1c1a8bea763de294917bf2c2cb49b479409",
+      "repo_only_commits": 7
+    },
+    "opendatahub-io/argo-workflows": {
+      "baseline_sha": "6f94cf93dc394e8ef927a745a203269443b7ad47",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/argo-workflows",
+      "relation": "diverged",
+      "release_only_commits": 160,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "0376f26cc56577a2d90778cd44424a2517b89044",
+      "repo_only_commits": 2
+    },
+    "opendatahub-io/batch-gateway": {
+      "baseline_sha": "0fef1167d45be7884e089bd1f3bffd7fc1ba2333",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/batch-gateway",
+      "relation": "diverged",
+      "release_only_commits": 224,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "2e6222f8a8bd08742fda09eadba5fb86165bb9ae",
+      "repo_only_commits": 14
+    },
+    "opendatahub-io/data-connect-hub": {
+      "baseline_sha": "7790aef836071470ccd9f5738b670b78e9ca5922",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/data-connect-hub",
+      "relation": "diverged",
+      "release_only_commits": 289,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "f9c89283b0f35276da136b45636eecfb15d26569",
+      "repo_only_commits": 11
+    },
+    "opendatahub-io/data-science-pipelines": {
+      "baseline_sha": "99d5da66f758d22eb96f8bda2ae46161100e75a6",
+      "default_branch": "master",
+      "downstream_repo": "red-hat-data-services/data-science-pipelines",
+      "relation": "diverged",
+      "release_only_commits": 707,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "e719499e478c093bd55f61ab72218d8d645e3b4d",
+      "repo_only_commits": 2
+    },
+    "opendatahub-io/data-science-pipelines-operator": {
+      "baseline_sha": "cae334037cffe1f0256fd440641edfe249f40a0a",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/data-science-pipelines-operator",
+      "relation": "diverged",
+      "release_only_commits": 584,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "6d0af50ba7ea4956391f9666118e07d97e2b1d73",
+      "repo_only_commits": 1
+    },
+    "opendatahub-io/distributed-workloads": {
+      "baseline_sha": "778bbbc2623bca6d40d246b75592f66cfffe0967",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/distributed-workloads",
+      "relation": "diverged",
+      "release_only_commits": 843,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "8b764840b24e3bc91ac8abfeb440eb5b5fc01bd3",
+      "repo_only_commits": 2
+    },
+    "opendatahub-io/eval-hub": {
+      "baseline_sha": "a4d7016d188df2751236896b4da68da7ef173567",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/eval-hub",
+      "relation": "ahead",
+      "release_only_commits": 359,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "c547832387c89369d4df6188745f2582deda1d8d",
+      "repo_only_commits": 0
+    },
+    "opendatahub-io/eval-hub-contrib": {
+      "baseline_sha": "e2bcb853bfc185cc1138eee9c1a3ca0ccd7c6217",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/eval-hub-contrib",
+      "relation": "diverged",
+      "release_only_commits": 136,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "4e1ba3f8584bff0d85d8b706e40ca687b05fcf20",
+      "repo_only_commits": 24
+    },
+    "opendatahub-io/feast": {
+      "baseline_sha": "3f890bc51a28d1e9650b86fd24181ce445694ab7",
+      "default_branch": "master",
+      "downstream_repo": "red-hat-data-services/feast",
+      "relation": "diverged",
+      "release_only_commits": 530,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "4c778d3809c212d1c2f08ef6fbbff9666a004a68",
+      "repo_only_commits": 23
+    },
+    "opendatahub-io/feast-module-operator": {
+      "baseline_sha": "b0742627c5a6cccca27c46ad22eea2500f386240",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/feast-module-operator",
+      "relation": "diverged",
+      "release_only_commits": 195,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "16dd9ca5798dbfc92b4657b3c5c65ef50539faa6",
+      "repo_only_commits": 23
+    },
+    "opendatahub-io/fms-guardrails-orchestrator": {
+      "baseline_sha": "41eac533558d9494a082e6347e0d18959ca5d74c",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/fms-guardrails-orchestrator",
+      "relation": "diverged",
+      "release_only_commits": 144,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "8ae9a7f44620cbde415f4d358bb4edce1c992c20",
+      "repo_only_commits": 10
+    },
+    "opendatahub-io/guardrails-detectors": {
+      "baseline_sha": "779c473472bf6b2686cbf14e77142fa1b15d6ac8",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/guardrails-detectors",
+      "relation": "diverged",
+      "release_only_commits": 149,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "911c2730d663c069e9042451bcc9d9a7a3231ca7",
+      "repo_only_commits": 27
+    },
+    "opendatahub-io/guardrails-regex-detector": {
+      "baseline_sha": "9d37ea23953aca05271dd70a6914fe926349a0cc",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/guardrails-regex-detector",
+      "relation": "diverged",
+      "release_only_commits": 2,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "5c6116749e66a3496f7a5ac7427219f294df7ec3",
+      "repo_only_commits": 1
+    },
+    "opendatahub-io/kserve": {
+      "baseline_sha": "e0c6c8559bd78fa9d7bb8692bb737c8e7eb4c931",
+      "default_branch": "master",
+      "downstream_repo": "red-hat-data-services/kserve",
+      "relation": "diverged",
+      "release_only_commits": 496,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "e6033523d662f5bc09274487485d29c2a4cb6788",
+      "repo_only_commits": 8
+    },
+    "opendatahub-io/kube-auth-proxy": {
+      "baseline_sha": "f13e051a629edd6072751553354f759af74e027b",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/kube-auth-proxy",
+      "relation": "ahead",
+      "release_only_commits": 223,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "72e89a24a5e2d9580366b54d64d92459e2e6000a",
+      "repo_only_commits": 0
+    },
+    "opendatahub-io/kube-rbac-proxy": {
+      "baseline_sha": "ab331ad287a485439d1c5687ce5af4185cfae0ee",
+      "default_branch": "master",
+      "downstream_repo": "red-hat-data-services/kube-rbac-proxy",
+      "relation": "diverged",
+      "release_only_commits": 177,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "cb46af609470033403e5f380410cdaf7f17422ba",
+      "repo_only_commits": 1
+    },
+    "opendatahub-io/kubeflow": {
+      "baseline_sha": "5b3bfe32fbb55c586003c9b77d9869ed693c7025",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/kubeflow",
+      "relation": "diverged",
+      "release_only_commits": 867,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "f2fb973d9a7cdffec4ade04ddedf0ef3a8734e1f",
+      "repo_only_commits": 14
+    },
+    "opendatahub-io/kuberay": {
+      "baseline_sha": "19387350e8a4c56308ef92e61d65e06e1c596dd5",
+      "default_branch": "dev",
+      "downstream_repo": "red-hat-data-services/kuberay",
+      "relation": "ahead",
+      "release_only_commits": 315,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "ba92d14d103f2fe44b0a3bf85782bbc84a0564b7",
+      "repo_only_commits": 0
+    },
+    "opendatahub-io/llama-stack-provider-trustyai-garak": {
+      "baseline_sha": "d5133cbb828f3eaf728038e4e0e23b1401eb2705",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/llama-stack-provider-trustyai-garak",
+      "relation": "diverged",
+      "release_only_commits": 189,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "3a6c2513679bc273d53871b4dacedceccb53bfd5",
+      "repo_only_commits": 3
+    },
+    "opendatahub-io/llm-d-async": {
+      "baseline_sha": "7bf647614b25a146d8be505ac781679dcf027716",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/llm-d-async",
+      "relation": "diverged",
+      "release_only_commits": 159,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "9cf5039839922c7bb0621521c9c0cbc998e4f59e",
+      "repo_only_commits": 3
+    },
+    "opendatahub-io/llm-d-batch-gateway-operator": {
+      "baseline_sha": "0a664e420c568de653be028777a3466b86acb94c",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/llm-d-batch-gateway-operator",
+      "relation": "diverged",
+      "release_only_commits": 176,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "f7e36d0744cfda0b0fdda685ee42c68412bdabd4",
+      "repo_only_commits": 2
+    },
+    "opendatahub-io/llm-d-kv-cache": {
+      "baseline_sha": "ea18752d52b5fe0097ee5278e5655939c1f2f655",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/llm-d-kv-cache",
+      "relation": "ahead",
+      "release_only_commits": 155,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "7d26368a61918bee5a5d3c3498e01f2d00923e7e",
+      "repo_only_commits": 0
+    },
+    "opendatahub-io/llm-d-router": {
+      "baseline_sha": "b382685c0d336ef70e03393edf39a622a98d238e",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/llm-d-router",
+      "relation": "diverged",
+      "release_only_commits": 192,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "f6b47cf29367517b2c3628d74efe3c19118fe2b3",
+      "repo_only_commits": 29
+    },
+    "opendatahub-io/lm-evaluation-harness": {
+      "baseline_sha": "0845b588303f1f59af98dd1c5bdbd78a9e75a1e2",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/lm-evaluation-harness",
+      "relation": "diverged",
+      "release_only_commits": 501,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "ff4ea2729d1ec86d9213ed24eb69120921b0f362",
+      "repo_only_commits": 599
+    },
+    "opendatahub-io/mcp-lifecycle-module-operator": {
+      "baseline_sha": "39f20d7e6a84e9108859505ba4a4f9ebb1b28fdd",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/mcp-lifecycle-module-operator",
+      "relation": "diverged",
+      "release_only_commits": 188,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "3d2154959aca178ec3b969f7024225c60916cd62",
+      "repo_only_commits": 6
+    },
+    "opendatahub-io/mcp-lifecycle-operator": {
+      "baseline_sha": "62532693e5778a7ed401894e7ff466c91f29b7a9",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/mcp-lifecycle-operator",
+      "relation": "diverged",
+      "release_only_commits": 168,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "abbee6996c2733f8a72a6034c34abf0f045f2225",
+      "repo_only_commits": 6
+    },
+    "opendatahub-io/ml-metadata": {
+      "baseline_sha": "eb040755426afeb3d3a3f4cc427fd059d79631aa",
+      "default_branch": "master",
+      "downstream_repo": "red-hat-data-services/ml-metadata",
+      "relation": "ahead",
+      "release_only_commits": 363,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "eee5a08984d25928db07da19496e4db13c1815b3",
+      "repo_only_commits": 0
+    },
+    "opendatahub-io/mlflow": {
+      "baseline_sha": "8025a9359662ac92db173d5d944f085a61f90fd3",
+      "default_branch": "master",
+      "downstream_repo": "red-hat-data-services/mlflow",
+      "relation": "diverged",
+      "release_only_commits": 161,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "2b0865a01d9aaea566803c22493494e479ce8997",
+      "repo_only_commits": 11
+    },
+    "opendatahub-io/mlflow-operator": {
+      "baseline_sha": "a29d50819db0de097632829aa534427865c89e89",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/mlflow-operator",
+      "relation": "diverged",
+      "release_only_commits": 312,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "920c856f614352f651062414971ccdc9206db9f7",
+      "repo_only_commits": 1
+    },
+    "opendatahub-io/model-metadata-collection": {
+      "baseline_sha": "501da4cbd1ee6c1a2cd59ad0383266909f9fab96",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/model-metadata-collection",
+      "relation": "ahead",
+      "release_only_commits": 234,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "c18640226f680a8f8aae30adf5eab734bcc83ced",
+      "repo_only_commits": 0
+    },
+    "opendatahub-io/model-registry": {
+      "baseline_sha": "51d3c2fd69c5d1b191e8c4a4a8c29b644ef6555a",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/model-registry",
+      "relation": "diverged",
+      "release_only_commits": 829,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "9e3eba39140d80b85839ede1e1d44933b88a5215",
+      "repo_only_commits": 39
+    },
+    "opendatahub-io/model-registry-operator": {
+      "baseline_sha": "76edccbba08c9698c46663d04be5ce2ee5a83cfc",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/model-registry-operator",
+      "relation": "diverged",
+      "release_only_commits": 596,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "2222c6d1b1d97c6d456439fb6ec90b88ec9f4cbc",
+      "repo_only_commits": 2
+    },
+    "opendatahub-io/models-as-a-service": {
+      "baseline_sha": "fdff0b37133ab5ca9b861445f5b5b16330a0da65",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/models-as-a-service",
+      "relation": "diverged",
+      "release_only_commits": 545,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "dd6be8b12cbbe380694fe0d8402a0f915c951dfe",
+      "repo_only_commits": 52
+    },
+    "opendatahub-io/notebooks": {
+      "baseline_sha": "4a17fc1ff2b6bef6cd642fa798c08c0359e8a5ec",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/notebooks",
+      "relation": "diverged",
+      "release_only_commits": 1461,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "94ced0ac6924c157c458ea4980fba58a10e6014d",
+      "repo_only_commits": 22
+    },
+    "opendatahub-io/odh-cli": {
+      "baseline_sha": "9d0780decace303cd7bddaf58727be14992a2226",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/odh-cli",
+      "relation": "ahead",
+      "release_only_commits": 307,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "8d5e51c8ff87f1b37fce6e7bf6a37a43fd7310d9",
+      "repo_only_commits": 0
+    },
+    "opendatahub-io/odh-dashboard": {
+      "baseline_sha": "8f06159e5c627df78a223746e8fef7c79e2ae228",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/odh-dashboard",
+      "relation": "diverged",
+      "release_only_commits": 1802,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "6fef8981f1eceef993db905ab5c3b895a232e08a",
+      "repo_only_commits": 122
+    },
+    "opendatahub-io/odh-gitops": {
+      "baseline_sha": "e1eb776bf1642040aeda1e97f9f590b2c8fd4ecb",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/odh-gitops",
+      "relation": "ahead",
+      "release_only_commits": 141,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "07994e6643a59c7b760c45e06fc4670022e36d66",
+      "repo_only_commits": 0
+    },
+    "opendatahub-io/odh-model-controller": {
+      "baseline_sha": "1053962734c004812d0e523e767c1a901fb947fe",
+      "default_branch": "incubating",
+      "downstream_repo": "red-hat-data-services/odh-model-controller",
+      "relation": "diverged",
+      "release_only_commits": 936,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "e7b82c4f8d98559a4e82cacb86ed871f43cf0ec2",
+      "repo_only_commits": 10
+    },
+    "opendatahub-io/odh-observability": {
+      "baseline_sha": "c1bdf94eb3d5ba33323aa4c1085ca64f1779f4e2",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/odh-observability",
+      "relation": "diverged",
+      "release_only_commits": 181,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "e5d09725c87f417d0ac9315e569a2023c946b3e2",
+      "repo_only_commits": 7
+    },
+    "opendatahub-io/ogx-distribution": {
+      "baseline_sha": "0e0c757331b3a7fe4a3bb7713f07bf959a41e261",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/ogx-distribution",
+      "relation": "diverged",
+      "release_only_commits": 361,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "349e4bba72bece62398096ce87525c6cb10ad6ea",
+      "repo_only_commits": 8
+    },
+    "opendatahub-io/ogx-k8s-operator": {
+      "baseline_sha": "d59257c22627918a47d70c6994eaa73c2c90bdce",
+      "default_branch": "odh",
+      "downstream_repo": "red-hat-data-services/ogx-k8s-operator",
+      "relation": "ahead",
+      "release_only_commits": 282,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "dd419138c836111e2d08d00690d13336902d473a",
+      "repo_only_commits": 0
+    },
+    "opendatahub-io/opendatahub-db-operator": {
+      "baseline_sha": "32fcc17cd42dce55f27a224c620fdb902a69addd",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/rhai-db-operator",
+      "relation": "ahead",
+      "release_only_commits": 112,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "951125d160b2e1f088f7248a9b3931e2c51a6573",
+      "repo_only_commits": 0
+    },
+    "opendatahub-io/opendatahub-operator": {
+      "baseline_sha": "6c139dfee71504eb8ee90fddaadbee47f8171f48",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/rhods-operator",
+      "relation": "diverged",
+      "release_only_commits": 6925,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "e8625142e507c0f2ac39f8a6e93fe2097e0f767b",
+      "repo_only_commits": 12
+    },
+    "opendatahub-io/openshell": {
+      "baseline_sha": "e8c9ee0964f2943151453a855b1002ab432abe34",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/OpenShell",
+      "relation": "diverged",
+      "release_only_commits": 508,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "6e3ac165d2702f0ddb20fad3ae13a765c9c101ba",
+      "repo_only_commits": 10
+    },
+    "opendatahub-io/openshell-dashboard": {
+      "baseline_sha": "df5c9e39b79c13fe3bd3334a705217790a408e54",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/openshell-dashboard",
+      "relation": "diverged",
+      "release_only_commits": 106,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "831f5920075d58028ce3c40e2634bf7915917d8b",
+      "repo_only_commits": 4
+    },
+    "opendatahub-io/openvino_model_server": {
+      "baseline_sha": "ca30357bf991b45763c73c5af3af496ab9e54a81",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/openvino_model_server",
+      "relation": "diverged",
+      "release_only_commits": 111,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "c913123efbf1230c5ed2bb0ba6ff8ed68481f684",
+      "repo_only_commits": 297
+    },
+    "opendatahub-io/pipelines-components": {
+      "baseline_sha": "9247f5b9c2c98d9158f9f1af09a405a891fcc24e",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/pipelines-components",
+      "relation": "diverged",
+      "release_only_commits": 378,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "df5097c90a76bca946002cd12c4f48f26084d3b2",
+      "repo_only_commits": 5
+    },
+    "opendatahub-io/praxis-ai-grid-operator": {
+      "baseline_sha": "70df731c9fbf76fd55b5cc85e60ed259dfb90a30",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/praxis-ai-grid-operator",
+      "relation": "diverged",
+      "release_only_commits": 136,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "9cad25c9ee2b881a0fa6a3e6ee686febd56488d8",
+      "repo_only_commits": 14
+    },
+    "opendatahub-io/ray-module-operator": {
+      "baseline_sha": "2d19b5443739e193e69662dfd17fccd04ae20526",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/ray-module-operator",
+      "relation": "ahead",
+      "release_only_commits": 81,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "fb94d3ca93c17ce2d987896f85c4bae4a6c1321b",
+      "repo_only_commits": 0
+    },
+    "opendatahub-io/rhaii-cluster-validation": {
+      "baseline_sha": "387f2890cfa7109fcd1a07cf8c40ddf3935ed8be",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/rhaii-cluster-validation",
+      "relation": "diverged",
+      "release_only_commits": 169,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "27a00a52e5bd0ce091869b48f98f2ecea0e72238",
+      "repo_only_commits": 4
+    },
+    "opendatahub-io/rhoai-mcp": {
+      "baseline_sha": "8e1c0a855f662ebefda4036fe66a2f295e37b38c",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/rhoai-mcp",
+      "relation": "diverged",
+      "release_only_commits": 159,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "f98981f2ceb6d1dfafda813b34c43d0580de166f",
+      "repo_only_commits": 1
+    },
+    "opendatahub-io/spark-operator": {
+      "baseline_sha": "1ca80c029a780e3bb153a014c7f49fd916ec3834",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/spark-operator",
+      "relation": "ahead",
+      "release_only_commits": 272,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "58f2855eb7dfa6c2c5cc98a2ba3108598fd48d1a",
+      "repo_only_commits": 0
+    },
+    "opendatahub-io/trainer": {
+      "baseline_sha": "4d33029fab07032c092abfaf09def5f1c1e20da2",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/trainer",
+      "relation": "diverged",
+      "release_only_commits": 266,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "271a5c0eca58c9c3d003f880cb0296839cc2b83b",
+      "repo_only_commits": 313
+    },
+    "opendatahub-io/trainer-operator": {
+      "baseline_sha": "4de61eec63c10b9144fb82e75fe8469eb039b73c",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/trainer-operator",
+      "relation": "ahead",
+      "release_only_commits": 184,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "55dd0b939dbc93cd35d006fc3cdbb3707f254265",
+      "repo_only_commits": 0
+    },
+    "opendatahub-io/training-operator": {
+      "baseline_sha": "28a60bd79b9dbbb39cd674d3660fa27ab1b42bdb",
+      "default_branch": "dev",
+      "downstream_repo": "red-hat-data-services/training-operator",
+      "relation": "diverged",
+      "release_only_commits": 457,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "758fa483df51e30746582e66ee823c06a98a22af",
+      "repo_only_commits": 14
+    },
+    "opendatahub-io/trustyai-explainability": {
+      "baseline_sha": "59cb99d0a02958933a728093b7690ace0657f00b",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/trustyai-explainability",
+      "relation": "diverged",
+      "release_only_commits": 118,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "0ab251314527e54d411c32839b729a5a24944041",
+      "repo_only_commits": 33
+    },
+    "opendatahub-io/trustyai-service": {
+      "baseline_sha": "55bf317dc61fc95b0970154b3b6f75fd9b43b32d",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/trustyai-service",
+      "relation": "ahead",
+      "release_only_commits": 91,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "18e4a87d5c677dd0288e99420d433599b4d1192a",
+      "repo_only_commits": 0
+    },
+    "opendatahub-io/trustyai-service-operator": {
+      "baseline_sha": "f34b2918741d383ee1e98f82ebd37b5a120708b6",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/trustyai-service-operator",
+      "relation": "diverged",
+      "release_only_commits": 350,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "bd306661101b0afc2e43a7362c3d589d7077559b",
+      "repo_only_commits": 176
+    },
+    "opendatahub-io/vllm-gaudi": {
+      "baseline_sha": "6822bb3a7f563bec7abbe7048abb0eface111e47",
+      "default_branch": "v1.19.0",
+      "downstream_repo": "red-hat-data-services/vllm-gaudi",
+      "relation": "ahead",
+      "release_only_commits": 5072,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "6c66cbc77235a1fb60f00f6b37fc652cd6f615c5",
+      "repo_only_commits": 0
+    },
+    "opendatahub-io/vllm-orchestrator-gateway": {
+      "baseline_sha": "6d43cddb195abdd568678625f9e1455bdad57f6f",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/vllm-orchestrator-gateway",
+      "relation": "diverged",
+      "release_only_commits": 50,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "c814f769d2d8c6fb0f737ebb0e2e04d3047a01cf",
+      "repo_only_commits": 13
+    },
+    "opendatahub-io/workbenches": {
+      "baseline_sha": "8c26b8b82afbfbbf91d5d91cb21bcb36a8f4dc2c",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/workbenches",
+      "relation": "diverged",
+      "release_only_commits": 103,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "f84e7796318db14b4197165eb34bc468fd1c90e2",
+      "repo_only_commits": 218
+    },
+    "opendatahub-io/workbenches-operator": {
+      "baseline_sha": "92635bf2059353a6c179507b0c6c1f9120d7311e",
+      "default_branch": "main",
+      "downstream_repo": "red-hat-data-services/workbenches-operator",
+      "relation": "diverged",
+      "release_only_commits": 292,
+      "release_ref": "rhoai-3.7-ea.1",
+      "release_sha": "7137bd4446dce1dc8d45978cdb4f525249d0234f",
+      "repo_only_commits": 17
+    }
+  },
+  "unresolved": {
+    "opendatahub-io/kserve-autogluon-server": "opendatahub-io/kserve-autogluon-server and red-hat-data-services/kserve-autogluon-server share no history that GitHub can compare (not found: /repos/opendatahub-io/kserve-autogluon-server/compare/master...346f45089ad42993abafe43f9520668c4898270f); use the SHA that the default branch resolves to",
+    "opendatahub-io/modelexpress": "opendatahub-io/modelexpress and red-hat-data-services/modelexpress share no history that GitHub can compare (not found: /repos/opendatahub-io/modelexpress/compare/main...c9ab78d08a158d2e992d8d4a72d05ebc32df604f); use the SHA that the default branch resolves to",
+    "opendatahub-io/praxis-extproc": "opendatahub-io/praxis-extproc and red-hat-data-services/praxis-extproc share no history that GitHub can compare (not found: /repos/opendatahub-io/praxis-extproc/compare/main...3fd663a07f3884deaa27ea88fd5c3eb2e3de7a37); use the SHA that the default branch resolves to"
+  }
+}
